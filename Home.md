@@ -6,5 +6,3 @@ The USUBotUniverse represents a bot-communication-protocoll which provides a uni
 
 This wiki documents the operation and contribution guidelines of the USUBotUniverse open source project.
 
-
-![](file:///C:/Users/usirhoffma/Desktop/Inter-Bot-Kommunikation/Infografik.PNG)
