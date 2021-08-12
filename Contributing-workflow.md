@@ -1,9 +1,9 @@
 Most technical decisions are decided through the "RFC" ([Request for Comments](https://en.wikipedia.org/wiki/Request_for_Comments)) process. Small changes, such as minor grammatical edits to the specification, do not need to need to follow the RFC process. However, if one intends to make a substantive change to the USUBotUniverse specification , the following process should be adhered to:
 
 
-1. Ideally have an informal discussion of the topic on the [USUBotUniverse Subreddit](https://www.reddit.com/r/USUBotUniverse/) with the "Change discussion"-flair in order to gauge basic viability. As a rule of thumb, receiving encouraging feedback from long-standing community members is a good indication that the RFC is worth pursuing.
+1. Ideally have an informal discussion of the topic on the [USUBotUniverse Subreddit](https://www.reddit.com/r/USUBotUniverse/) with the "Change discussion"-flair in order to gauge basic viability. As a rule of thumb, receiving encouraging feedback from long-standing community members or core team members is a good indication that the RFC is worth pursuing.
 
-2. Write up a formal proposal, including requested changes to the current specification, as a pull request on GitHub
+2. Write up a formal proposal, including requested changes to the current specification, as a pull request on GitHub.
 A core team member will be reviewing your pull request of this RFC.
 
 3. Work to build broad support from the community. Encouraging people to comment, show support, show dissent, etc. Ultimately the level of community support for a change will decide its fate.
