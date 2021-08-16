@@ -1,3 +1,28 @@
+# Contributing to the USUBotUniverse
+
+The USUBotUniverse strives to be community driven and thus relies on suggestions and assistance from people such as yourself. We welcome any contribution that you are willing to provide whether it be in the form of syntax suggestions, feature requests, documentation help, or simply pointing out our ~~tyops~~ typos. All that we ask is that you agree to the following [contributor agreement](#contributor-agreement) and follow a [few guidelines](#how-to-contribute).
+
+# Contributor agreement
+
+I understand that WDL is a community-driven standard. Any ideas or suggestions I provide may be used by the community and may become part of the official WDL specification under the [GNU Lesser General Public License v2.1](https://github.com/USUBotUniverse/USUBotUniverse/blob/main/LICENSE). I attest that all contributions are my own and not copyrighted by another party.
+
+# How to contribute
+## Contributions to the USUBotUniverse discussions
+
+The USUBotUniverse is a free and open source Bot-Communication-Protocol. It vision is, to enable communication between various ChatBots to build whole Bot-Networks. In order to achieve this goal we rely on actual humans to help keep us on the right course.  Fellow USUBotUniverse enthusiasts debate the finer points of syntax over in the [USUBotUniverse Subreddit](https://www.reddit.com/r/USUBotUniverse/) and everyone is invited to participate.
+
+## Contributions to the documentation, code, etc
+
+We welcome any contribution to the USUBotUniverse [Github repository](https://github.com/USUBotUniverse/USUBotUniverse), whether it be to the code, documentation, or anything we haven't yet thought of. To do this, first fork then clone the repo:
+
+    git clone git@github.com:your-username/USUBotUniverse/USUBotUniverse.git
+    
+Make your change and then push your changes to the fork and [submit a pull request](https://help.github.com/articles/creating-a-pull-request-from-a-fork/)
+
+## RFC Process
+
+Any changes submitted to the USUBotUniverse Specification are subject to the Contributing Workflow. Please review and familiarize yourself with the process if you would like to see changes submitted to the specification:
+    
 Most technical decisions are decided through the "RFC" ([Request for Comments](https://en.wikipedia.org/wiki/Request_for_Comments)) process. Small changes, such as minor grammatical edits to the specification, do not need to need to follow the RFC process. However, if one intends to make a substantive change to the USUBotUniverse specification , the following process should be adhered to:
 
 
