@@ -1,4 +1,4 @@
-Changelog
+Changelog of the USUBotUniverse
 ==========
 
 <!--
