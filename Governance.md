@@ -9,7 +9,7 @@ Current core team members are:
 | Name               | Organization                    | github                  |
 |:-------------------|:--------------------------------|:------------------
 | Admin Account      | USU                             | [Admin Account](https://github.com/USU-Bot-Universe) |
-| Michael Schlegel   | USU                             | - |
+| Michael Schlegel   | USU                             | [usimschleg](https://github.com/usimschleg) |
 | Harald Huber       | USU                             | - |
 | Robin Hoffmann     | USU                             | [robUSU](https://github.com/robUSU) |
 
