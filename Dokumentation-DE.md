@@ -1,10 +1,10 @@
-# USUBotUniverse Kommunikationsprotokoll
+# USU Bot Universe Kommunikationsprotokoll
 
 [TOC]
 
 ## Anbindung
 
-Zur Anbindung von verschiedenenen Front-end's stehen im USUBotUniverse sogenannte "Connector's" zur Verfügung. Über diese können verschiedenen Kommunikationsprotokolle zur Anbindung verschiedenener Anwendung generiert werden. Jeder Konnektor wird über einen speziellen Rest-Service mittels eindeutiger URL angesprochen. Die URL ist jeweils in der Bot-Konfiguration des jeweiligen Connector's zu finden.
+Zur Anbindung von verschiedenenen Front-end's stehen im USU Bot Universe sogenannte "Connector's" zur Verfügung. Über diese können verschiedenen Kommunikationsprotokolle zur Anbindung verschiedenener Anwendung generiert werden. Jeder Konnektor wird über einen speziellen Rest-Service mittels eindeutiger URL angesprochen. Die URL ist jeweils in der Bot-Konfiguration des jeweiligen Connector's zu finden.
 
 Typischerweise ist solch eine URL wie folgt aufgebaut:
 
@@ -39,7 +39,7 @@ Der Default Connector ist der der Standard-Connector mit dem auch eigene Bot der
 
 ### Die Basis JSON-Struktur
 
-Das Kommunikationsprotokoll des USUBotUniverse verwendet zum Austausch von Daten eine JSON-Datenstruktur. Es gibt eine Basisstruktur für Anfragen "Requests" und eine Basisstruktur für Antworten "Responses". 
+Das Kommunikationsprotokoll des USU Bot Universe verwendet zum Austausch von Daten eine JSON-Datenstruktur. Es gibt eine Basisstruktur für Anfragen "Requests" und eine Basisstruktur für Antworten "Responses". 
 
 #### Request
 
