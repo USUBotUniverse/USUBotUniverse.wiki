@@ -1,4 +1,4 @@
-Changelog of the USUBotUniverse
+Changelog of the USU Bot Universe
 ==========
 
 <!--
