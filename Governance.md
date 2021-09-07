@@ -1,8 +1,8 @@
-USUBotUniverse Governance and Process
+USU Bot Universe Governance and Process
 ==============================
 
 
-The USUBotUniverse has a community-driven development process where most decisions are made through consensus, under the stewardship of a 'core team'. The core team is responsible for steering the design and development process, overseeing the introduction of new features, setting priorities and release schedule, and ultimately making decisions for the rare instances where there is no community consensus. 
+The USU Bot Universe has a community-driven development process where most decisions are made through consensus, under the stewardship of a 'core team'. The core team is responsible for steering the design and development process, overseeing the introduction of new features, setting priorities and release schedule, and ultimately making decisions for the rare instances where there is no community consensus. 
 
 Current core team members are:
 
