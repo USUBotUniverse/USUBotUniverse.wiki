@@ -293,7 +293,7 @@ The "sessionAttributes" element contains essential parameters for the actual ses
 | speech      | The text of a speech bubble to be spoken in SSML syntax.     | String  | yes       |
 | delay       | Specifies the waiting time in milliseconds before the balloon should be displayed in the frontend. If a value <= 0 is specified, the balloon is displayed immediately. Default value is 0. | Integer | yes       |
 | silentDelay | If the value 'false' is specified here, an animation (pause for thought) is displayed for the waiting time 'delay'. For the value 'true' nothing is displayed. The default value is 'false'. | Boolean | yes       |
-| metadata    | A Key/Value memory for additional information.        | Object  | yes       |
+| metadata    | A Key/Value memory for additional information such as solution doc guid and name        | Object  | yes       |
 
 ###### The 'interaction' attribute
 
@@ -306,7 +306,10 @@ The "sessionAttributes" element contains essential parameters for the actual ses
     	"label" : "<label>",
     	"value" : "<command>",
     	"styleInfo" : "<css style>",
-    	"metadata" : { }
+    	"metadata" : {
+                    "docName" : "Meta docu",
+                    "docGuid" : "sfjfi332434",
+                   }
 	   }
      ],
 	"inputFieldActive" : true "or" false,
