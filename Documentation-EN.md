@@ -281,7 +281,12 @@ The "sessionAttributes" element contains essential parameters for the actual ses
         "content" : "<text>",
         "speech" : "<ssml>",
         "delay" : "delay in ms (int)",
-        "metadata" : { },
+       "metadata" : {
+                    "docName" : "Meta docu",
+                    "docGuid" : "sfjfi332434",
+                    "messageType" : "WELCOME_MESSAGE",
+                   }
+	   },
     	"silentDelay" : true "or" false
     }
 ]
